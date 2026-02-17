@@ -11,6 +11,7 @@ public class menu {
         menuMarca menuMarca = new menuMarca();
         menuVenta menuVenta = new menuVenta();
         menuReportes menuReportes = new menuReportes();
+        menuFiltro menuFiltro = new menuFiltro();
         Scanner sc = new Scanner(System.in);
         do {
             System.out.println("""
@@ -19,7 +20,7 @@ public class menu {
                        2.   Gestionar Celulares.
                        3.   Gestionar Marcas.
                        4.   Gestionar Ventas.
-                       5.   Generar reporte.
+                       5.   Gestionar reportes especiales
                        6.   Salir.
                        ******************************
                        """);
